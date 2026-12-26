@@ -1,0 +1,2 @@
+REC000000012026-09-0PAY  Synthetic Sender  Synthetic Receiver 000000125000EGPDemo positional row END
+REC000000022026-09-0PAY  Example Company   Example Customer   000000075500EGPSecond demo row     END

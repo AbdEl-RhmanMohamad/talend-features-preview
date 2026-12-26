@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_KqOYkKebEfGa1pNYsujA8Q" name="Customers_File" id="_KqFOoKebEfGa1pNYsujA8Q" dataPackage="_KqOYkaebEfGa1pNYsujA8Q" Server="Localhost localhost" FilePath="data/input/customers_dim.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FooterValue="0" LimitValue="" FirstLineCaption="true" EscapeChar="&quot;\&quot;&quot;" TextEnclosure="&quot;\&quot;&quot;" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_KqOYkaebEfGa1pNYsujA8Q" name="default" dataManager="_KqOYkKebEfGa1pNYsujA8Q">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_KqOYkqebEfGa1pNYsujA8Q" id="_DitjUKebEfGa1pNYsujA8Q" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_KqOYk6ebEfGa1pNYsujA8Q" label="customer_id" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_KqOYlKebEfGa1pNYsujA8Q" label="customer_segment" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_KqOYlaebEfGa1pNYsujA8Q" label="region" length="13" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

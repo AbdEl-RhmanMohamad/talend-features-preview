@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_kxoVYKUhEfGZ8MDrhbdijQ" confirmationNeeded="false" hide="false" name="Default">
+  <contextParameter xmi:id="_kxoVYaUhEfGZ8MDrhbdijQ" comment="" name="var_Landing_Dir" prompt="var_Landing_Dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="data/landing"/>
+  <contextParameter xmi:id="_kxoVYqUhEfGZ8MDrhbdijQ" comment="" name="var_Staging_Dir" prompt="var_Staging_Dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="data/staging"/>
+  <contextParameter xmi:id="_kxoVY6UhEfGZ8MDrhbdijQ" comment="" name="var_Archive_Dir" prompt="var_Archive_Dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="data/archive"/>
+  <contextParameter xmi:id="_kxoVZKUhEfGZ8MDrhbdijQ" comment="" name="var_Error_Dir" prompt="var_Error_Dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="data/error"/>
+  <contextParameter xmi:id="_IyRvwKU7EfGZ8MDrhbdijQ" comment="" name="zip_password" prompt="zip_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="CHANGE_ME"/>
+</talendfile:ContextType>

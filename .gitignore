@@ -1,0 +1,6 @@
+*.log
+output/
+data/landing/*
+data/staging/*
+data/archive/*
+data/error/*

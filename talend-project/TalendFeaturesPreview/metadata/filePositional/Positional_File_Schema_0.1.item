@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:PositionalFileConnection xmi:id="_dxnQYKX_EfGR_qpDhSiNyw" name="Positional_File_Schema" id="_dxKkcKX_EfGR_qpDhSiNyw" dataPackage="_dxn3cKX_EfGR_qpDhSiNyw" Server="Localhost localhost" FilePath="data/input/positional_sample.txt" Encoding="UTF-8" FieldSeparatorValue="&quot;11,9,5,18,19,12,3,20,*&quot;" RowSeparatorValue="&quot;\n&quot;" HeaderValue="0"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_dxn3cKX_EfGR_qpDhSiNyw" name="default" dataManager="_dxnQYKX_EfGR_qpDhSiNyw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_dxn3caX_EfGR_qpDhSiNyw" id="_meJ_MKX-EfGR_qpDhSiNyw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dxn3cqX_EfGR_qpDhSiNyw" label="Column0" length="11" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dxn3c6X_EfGR_qpDhSiNyw" label="Column1" length="-1" talendType="id_Date" pattern="&quot;yyyy-MM-dd&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dxn3dKX_EfGR_qpDhSiNyw" label="Column2" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dxn3daX_EfGR_qpDhSiNyw" label="Column3" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dxn3dqX_EfGR_qpDhSiNyw" label="Column4" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dxn3d6X_EfGR_qpDhSiNyw" label="Column5" length="12" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dxn3eKX_EfGR_qpDhSiNyw" label="Column6" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dxn3eaX_EfGR_qpDhSiNyw" label="Column7" length="20" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dxn3eqX_EfGR_qpDhSiNyw" label="Column8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
