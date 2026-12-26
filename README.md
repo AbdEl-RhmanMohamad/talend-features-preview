@@ -53,6 +53,5 @@ The import archive root must be named `PROJ1` to match the project label inside 
 ## Limitations
 
 - This is a features showcase, not a production pipeline: outputs are logged with `tLogRow` rather than loaded to a database.
-- No database, CDC, SCD, or orchestration features are included in these jobs.
 - FTP/SSH endpoints and credentials are placeholders; the archive step assumes a remote host with `zip` available.
 - Job screenshots are the Preview Pictures from generated Studio documentation.
