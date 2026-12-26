@@ -55,3 +55,7 @@ The import archive root must be named `PROJ1` to match the project label inside 
 - This is a features showcase, not a production pipeline: outputs are logged with `tLogRow` rather than loaded to a database.
 - FTP/SSH endpoints and credentials are placeholders; the archive step assumes a remote host with `zip` available.
 - Job screenshots are the Preview Pictures from generated Studio documentation.
+
+## License
+
+Copyright (c) 2026 Abdelrhman Ashraf Mohamad. All rights reserved. This is a portfolio showcase for review and evaluation only — no permission to use, copy, modify, or distribute without prior written permission. See [LICENSE](LICENSE).
